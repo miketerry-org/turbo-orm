@@ -1,0 +1,6 @@
+.ds_store
+.enigma.env
+.env
+.git
+apps
+node_modules

@@ -1,0 +1,56 @@
+{
+  "name": "turbo-orm",
+  "version": "0.2.0",
+  "description": "Implements a  fast, light weight object relational mapping for the knex query builder",
+  "license": "MIT",
+  "author": "Mike Terry",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_ENV=development nodemon index.js --watch .",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "test:only": "node --test --test-only"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "knex",
+    "db",
+    "database",
+    "model",
+    "row",
+    "table",
+    "model",
+    "sql",
+    "postgres",
+    "mysql",
+    "mariadb",
+    "sqlite",
+    "sqlite3"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miketerry-org/turbo-orm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miketerry-org/turbo-orm/issues"
+  },
+  "homepage": "https://github.com/miketerry-org/turbo-orm#readme",
+  "dependencies": {
+    "knex": "^3.2.10"
+  },
+  "devDependencies": {
+    "sqlite3": "^6.0.1"
+  }
+}
